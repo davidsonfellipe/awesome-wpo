@@ -436,6 +436,7 @@ Here's a quick overview of the categories covered in this collection:
 
 - [HTTP Archive](https://httparchive.org/) - It's a permanent repository of web performance information such as size of pages, failed requests, and technologies utilized. This performance information allows us to see trends in how the Web is built and provides a common data set from which to conduct web performance research.
 - [Chrome User Experience Report (CrUX)](https://developer.chrome.com/docs/crux/) - Origin-level real-user performance data from Chrome users.
+- [Small Business Website Speed Benchmarks (2027)](https://github.com/mirinlabs/website-speed-benchmarks-2027) - Open CC BY 4.0 dataset of anonymized Google Lighthouse mobile LCP and performance scores across 692 small-business websites by CMS and vertical.
 
 ## Other Awesome Lists
 
