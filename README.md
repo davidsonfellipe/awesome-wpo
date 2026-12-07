@@ -111,6 +111,7 @@ Here's a quick overview of the categories covered in this collection:
 - [Paint Timing API (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/Paint_Timing_API) - First paint and first contentful paint signals.
 - [Largest Contentful Paint API (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/LargestContentfulPaint) - Programmatic access to LCP entries.
 - [Layout Instability API (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/LayoutShift) - Measure and inspect layout shifts (CLS).
+- [WooCommerce Performance Checklist](https://github.com/IMADOCO/woocommerce-performance-checklist) - A practical checklist for diagnosing and optimizing WooCommerce performance, covering caching, database queries, HPOS, server configuration, and checkout performance.
 
 ## Events
 
