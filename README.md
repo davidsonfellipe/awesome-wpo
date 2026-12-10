@@ -302,7 +302,8 @@ Here's a quick overview of the categories covered in this collection:
 - [Optimizt](https://github.com/343dev/optimizt) - CLI image optimization tool. It can compress PNG, JPEG, GIF and SVG lossy and lossless, and also create AVIF and WebP versions for raster images.
 - [ResponsiveImage](https://responsive-image.dev/) - Generate optimized images (WebP, AVIF) and LQIP placeholders using Vite or Webpack plugins and render responsive image markup with an image component for multiple frameworks.
 - [Adaptive Images](https://adaptive-images.com/) - Server-side PHP tool that detects screen size and automatically creates, caches, and delivers device-appropriate resized images from existing `<img>` markup.
-
+- [500Toolbox Image Compressor](https://www.500toolbox.com/tools/image/compressor) - Free online image compressor for JPG, PNG, WebP and AVIF. Re-encodes on your device with a live before and after slider, keeps pixel size the same, and needs no signup.
+  
 ## Lazyloaders
 
 - [lazyload](https://github.com/vvo/lazyload) - Defer images, iframes, and widgets with a standalone JavaScript lazyloader (~1kb).
