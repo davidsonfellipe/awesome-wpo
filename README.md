@@ -192,6 +192,7 @@ Here's a quick overview of the categories covered in this collection:
 - [bundle.js.org](https://bundle.js.org/) - Quick online npm package size checker.
 - [Webpack bundle analyzer](https://github.com/webpack/webpack-bundle-analyzer) - Webpack plugin and CLI utility that represents bundle content as a convenient interactive zoomable treemap.
 - [Disc](http://hughsk.io/disc/) - Visualise the module tree of browserify project bundles and track down bloat.
+- [edgebudget](https://github.com/xudukongju/edgebudget) - Zero-dependency CLI and GitHub Action enforcing Cloudflare Workers Free/Paid gzip limits, startup CPU budgets, and static edge-trap checks.
 - [Lasso-analyzer](https://github.com/pajaydev/lasso-analyzer) - Analyze and visualise project bundles created by Lasso.
 - [Compression Webpack plugin](https://github.com/webpack/compression-webpack-plugin) - Prepare compressed versions of assets to serve them with Content-Encoding.
 - [BundleStats](https://github.com/relative-ci/bundle-stats) - Generate bundle report(bundle size, assets, modules, packages) and compare the results between different builds.
