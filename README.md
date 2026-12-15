@@ -284,6 +284,7 @@ Here's a quick overview of the categories covered in this collection:
 - [Gulp-imagemin](https://github.com/sindresorhus/gulp-imagemin) - Minify PNG, JPEG, GIF and SVG images with imagemin for Gulp.
 - [Grunt-WebP](https://github.com/somerandomdude/grunt-webp) - Convert your images to WebP format.
 - [Gulp-WebP](https://github.com/sindresorhus/gulp-webp) - Convert images to WebP for Gulp.
+- [Image Tool+](https://d1v1b.com/en/products/image-tool) - macOS app that batch-converts images to WebP, AVIF and JPEG XL to reduce file size, with resizing and watermarking. Local processing only.
 - [Imageoptim](https://imageoptim.com/mac) - Free app that makes images take up less disk space and load faster, without sacrificing quality. It optimizes compression parameters, and removes junk metadata and unnecessary color profiles.
 - [Imager](http://github.com/imager-io/imager) - Automated image compression for efficiently distributing images on the web.
 - [Grunt-imageoptim](https://github.com/JamieMason/grunt-imageoptim) - Make ImageOptim, ImageAlpha, and JPEGmini part of your automated build process.
@@ -302,6 +303,7 @@ Here's a quick overview of the categories covered in this collection:
 - [Optimizt](https://github.com/343dev/optimizt) - CLI image optimization tool. It can compress PNG, JPEG, GIF and SVG lossy and lossless, and also create AVIF and WebP versions for raster images.
 - [ResponsiveImage](https://responsive-image.dev/) - Generate optimized images (WebP, AVIF) and LQIP placeholders using Vite or Webpack plugins and render responsive image markup with an image component for multiple frameworks.
 - [Adaptive Images](https://adaptive-images.com/) - Server-side PHP tool that detects screen size and automatically creates, caches, and delivers device-appropriate resized images from existing `<img>` markup.
+- [WebP Converter.](https://d1v1b.com/en/products/webp-converter) - macOS app that batch-converts PNG, JPG, HEIC and GIF to WebP (and WebP back to PNG). Fully local and offline.
 
 ## Lazyloaders
 
