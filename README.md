@@ -61,6 +61,7 @@ Here's a quick overview of the categories covered in this collection:
 - [accessibility](https://github.com/addyosmani/web-quality-skills#accessibility) - WCAG compliance, screen reader support, and keyboard navigation.
 - [performance](https://github.com/addyosmani/web-quality-skills#performance) - Loading speed, runtime efficiency, and resource optimization.
 - [best-practices](https://github.com/addyosmani/web-quality-skills#best-practices) - Security, modern APIs, and code quality patterns.
+- [lighthouse-optimizer](https://github.com/M-Alaa-Shanwani/lighthouse-optimizer) - Closed-loop agent skill and zero-dependency Node.js audit runner for improving Performance, Accessibility, Best Practices, and SEO across mobile and desktop.
 
 ## Articles
 
