@@ -165,6 +165,7 @@ Here's a quick overview of the categories covered in this collection:
 ## Analyzers - API
 
 - [PSI](https://github.com/GoogleChromeLabs/psi) - PageSpeed Insights for Node.js - with reporting.
+- [Bulk PageSpeed Audit](https://apify.com/cobaltfern/pagespeed-audit) - Runs Google's PageSpeed Insights API over many URLs or a sitemap and returns Lighthouse scores, lab metrics, CrUX field Core Web Vitals and pass/fail thresholds for mobile and desktop.
 
 ## Application Performance Monitoring
 
