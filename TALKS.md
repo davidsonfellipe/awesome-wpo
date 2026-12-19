@@ -58,6 +58,11 @@
 - [English] Dotdash Meredith's culture of performance monitoring and optimization - by NY Web Performance Meetup ~ [video](https://www.youtube.com/watch?v=ZYEkDjiEOI4)
 - [English] Improving performance for 3 million sites - by NY Web Performance Meetup ~ [video](https://www.youtube.com/watch?v=yW_4A4pTPA4)
 - [English] Digging into Interaction to Next Paint - by NY Web Performance Meetup ~ [video](https://www.youtube.com/watch?v=bDJB-AQDciE)
+- [English] Fast & !Furious - Debugging INP - Brian Ramirez - by HH Web Performance Meetup ~ [video](https://www.youtube.com/watch?v=nQByr5Yyclw)
+- [English] Measuring Performance of Single Page Apps - Erik Witt - by HH Web Performance Meetup ~ [video](https://www.youtube.com/watch?v=mbyjqL_Xfls)
+- [English] Reducing Layout Shifts with Custom Fallback Fonts - Brian Ramirez - by HH Web Performance Meetup ~ [video](https://www.youtube.com/watch?v=0bZMVqXpAGY)
+- [English] Exciting WebPageTest Scripting - Tobias Baldauf - by HH Web Performance Meetup ~ [video](https://www.youtube.com/watch?v=5QIyNaVs_B0)
+- [English] Predictive Preloads - Erik Witt - by HH Web Performance Meetup ~ [video](https://www.youtube.com/watch?v=av9B0l5u84w)
 
 ## 2022
 - [English] Priority Hints - What Your Browser Doesn’t Know (Yet) - by NY Web Performance Meetup ~ [video](https://www.youtube.com/watch?v=KRoyFrfEALQ)
