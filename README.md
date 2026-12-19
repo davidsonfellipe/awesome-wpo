@@ -7,42 +7,35 @@ Welcome to the curated list of Web Performance Optimization resources. This repo
 
 > :globe_with_meridians: **Browse online:** This list is also available as a website at **[awesome-wpo.dev](https://awesome-wpo.dev/)**.
 
-## Categories
-
-:globe_with_meridians: [Awesome WPO / Website](https://awesome-wpo.dev/)
-
-:memo: [Awesome WPO / Articles](#articles)
-
-:books: [Awesome WPO / Books](#books)
-
-:book: [Awesome WPO / Docs](#documentation)
-
-:calendar: [Awesome WPO / Events](#events)
-
-:movie_camera: [Awesome WPO / Talks](#talks)
-
-## Table of Contents
-
-Here's a quick overview of the categories covered in this collection:
+## Contents
 
 - [Agent Skills](#agent-skills)
-- [Analyzers](README.md#analyzers)
-- [Analyzers API](README.md#analyzers---api)
+- [Articles](#articles)
+- [Books](#books)
+- [Case studies](#case-studies)
+- [Documentation](#documentation)
+- [Events](#events)
+  - [Conferences](#conferences)
+  - [Meetups](#meetups)
+- [Talks](#talks)
+- [Tools](#tools)
+- [Analyzers](#analyzers)
+- [Analyzers API](#analyzers-api)
 - [Application Performance Monitoring](#application-performance-monitoring)
+- [Real User Monitoring](#real-user-monitoring)
 - [Bundle Analyzer](#bundle-analyzer)
 - [Benchmarks](#benchmarks)
 - [Bookmarklets](#bookmarklets)
 - [CDN](#cdn)
 - [Core Web Vitals](#core-web-vitals)
 - [Extensions](#extensions)
-- [Image Optimizers](#image-optimizers)
 - [Generators](#generators)
+- [Image Optimizers](#image-optimizers)
 - [Lazyloaders](#lazyloaders)
 - [Loaders](#loaders)
 - [Metrics Monitor](#metrics-monitor)
 - [Minifiers](#minifiers)
 - [Miscellaneous](#miscellaneous)
-- [Real User Monitoring](#real-user-monitoring)
 - [SVG](#svg)
 - [Web Components](#web-components)
 - [Web server Benchmarks](#web-server-benchmarks)
@@ -50,7 +43,6 @@ Here's a quick overview of the categories covered in this collection:
 - [Specs](#specs)
 - [Stats](#stats)
 - [Other Awesome Lists](#other-awesome-lists)
-- [Contributing](#contributing)
 
 ## Agent Skills
 
@@ -64,7 +56,7 @@ Here's a quick overview of the categories covered in this collection:
 
 ## Articles
 
-> Browse on [awesome-wpo.dev](https://awesome-wpo.dev/) or see [ARTICLES.md](ARTICLES.md).
+> Browse on [awesome-wpo.dev](https://awesome-wpo.dev/articles) or see [ARTICLES.md](ARTICLES.md).
 
 ## Books
 
@@ -125,11 +117,11 @@ Here's a quick overview of the categories covered in this collection:
 
 ### Meetups
 
-> Browse on [awesome-wpo.dev](https://awesome-wpo.dev/) or see [MEETUPS.md](MEETUPS.md).
+> Browse on [awesome-wpo.dev](https://awesome-wpo.dev/meetups) or see [MEETUPS.md](MEETUPS.md).
 
 ## Talks
 
-> Browse on [awesome-wpo.dev](https://awesome-wpo.dev/) or see [TALKS.md](TALKS.md).
+> Browse on [awesome-wpo.dev](https://awesome-wpo.dev/talks) or see [TALKS.md](TALKS.md).
 
 ## Tools
 
@@ -145,8 +137,8 @@ Here's a quick overview of the categories covered in this collection:
 - [PageGym](https://pagegym.com) - Advanced page speed analysis and optimization tool for experienced users and technical SEO professionals.
 - [DebugBear](https://www.debugbear.com/) - Site monitoring based on Lighthouse. See how your scores and metrics changed over time, with a focus on understanding what caused each change. Paid product with a free 30-day trial.
 - [Page Speed](https://developers.google.com/speed) - The PageSpeed family of tools is designed to help you optimize the performance of your site. PageSpeed Insights products will help you identify performance best practices that can be applied to your site, and PageSpeed optimization tools can help you automate the process.
-- [Dareboost](https://www.dareboost.com/) - [Multi-audit] Website quality testing across performance, accessibility, SEO, and security best practices.
-- [Screpy](https://screpy.com) - [Multi-audit] AI-based performance, SEO, uptime, and quality monitoring.
+- [Dareboost](https://www.dareboost.com/) - \[Multi-audit] Website quality testing across performance, accessibility, SEO, and security best practices.
+- [Screpy](https://screpy.com) - \[Multi-audit] AI-based performance, SEO, uptime, and quality monitoring.
 - [YSlow](https://github.com/marcelduran/yslow) - Analyzes web pages and suggests ways to improve their performance based on a set of rules for high-performance web pages.
 - [Grunt-WebPageTest](https://github.com/sideroad/grunt-wpt) - Grunt plugin for continuous measurement of WebPageTest. ([Demo](http://sideroad.github.io/sample-wpt-page/))
 - [Grunt-perfbudget](https://github.com/tkadlec/grunt-perfbudget) - A Grunt.js task for enforcing a performance budget ([more on performance budgets](https://timkadlec.com/2013/01/setting-a-performance-budget/)).
@@ -162,7 +154,7 @@ Here's a quick overview of the categories covered in this collection:
 - [Webfont Usage Analyzer](https://github.com/paulcalvano/webfont-usage-analyzer) - Bookmarklet script to map loaded web fonts to visible DOM usage and help spot font optimization opportunities.
 - [Waterfall Tools](https://waterfall-tools.com/) - Advanced client-side network request waterfall viewer for HAR, WPT JSON, Chrome traces/netlogs, and tcpdump captures.
 
-## Analyzers - API
+## Analyzers API
 
 - [PSI](https://github.com/GoogleChromeLabs/psi) - PageSpeed Insights for Node.js - with reporting.
 
