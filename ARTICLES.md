@@ -8,6 +8,7 @@
 - [Introducing Waterfall Tools](https://blog.patrickmeenan.com/2026/04/12/introducing-waterfall-tools/) - by Patrick Meenan
 - [How to use standard HTML video and audio lazy loading on the web today](https://engineering.squarespace.com/blog/2026/how-to-use-standard-html-video-and-audio-lazy-loading-on-the-web-today) - by Squarespace Engineering
 - [Lighthouse Agentic Browsing scoring](https://developer.chrome.com/docs/lighthouse/agentic-browsing/scoring) - by Chrome for Developers
+- [Core Web Vitals for startup websites: what to fix first](https://sitepatent.com/blog/core-web-vitals-for-startup-websites) - by SitePatent
 
 ## 2025
 
