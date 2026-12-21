@@ -153,6 +153,7 @@ Welcome to the curated list of Web Performance Optimization resources. This repo
 - [Web Font Analyzer](https://tools.paulcalvano.com/wpt-font-analysis/) - Inspect font loading timing, payload, and glyph usage using WebPageTest data.
 - [Webfont Usage Analyzer](https://github.com/paulcalvano/webfont-usage-analyzer) - Bookmarklet script to map loaded web fonts to visible DOM usage and help spot font optimization opportunities.
 - [Waterfall Tools](https://waterfall-tools.com/) - Advanced client-side network request waterfall viewer for HAR, WPT JSON, Chrome traces/netlogs, and tcpdump captures.
+- [loaftap](https://github.com/imadeddinedz/loaftap) - Single-binary Go Chrome DevTools Protocol profiler for W3C Long Animation Frames (LoAF), source-map blame, 2-pass HAR third-party quarantine, layout-verified dead CSS pruning, and Mann-Whitney U CI gates.
 
 ## Analyzers API
 
