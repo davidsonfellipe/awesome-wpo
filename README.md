@@ -165,6 +165,7 @@ Welcome to the curated list of Web Performance Optimization resources. This repo
 - [Pingdom](https://www.pingdom.com/) - A tool to get the uptime of your website (with probes from different locations).
 - [UptimeRobot](https://uptimerobot.com) - Another uptime monitoring tool (with a generous free plan).
 - [StatusList](https://statuslist.app) - Uptime, performance monitoring with debug details, and hosted status page in one simple dashboard.
+- [RealUptime](https://realuptime.io) - Uptime monitoring from several regions, with status pages and error tracking on the same plan.
 
 ## Real User Monitoring
 
