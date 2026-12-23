@@ -4,6 +4,7 @@
 
 ## 2026
 
+- [cdnjs vs jsDelivr vs unpkg: measured latency](https://vuetelemetry.com/articles/cdnjs-vs-jsdelivr-vs-unpkg) - by VueTelemetry. Cold-request latency benchmark of the three public JS CDNs.
 - [Serving Static Content with Cloud Storage? Don't Forget the CDN!](https://paulcalvano.com/2026-02-09-serving-static-content-with-cloud-storage-dont-forget-the-cdn/) - by Paul Calvano
 - [Introducing Waterfall Tools](https://blog.patrickmeenan.com/2026/04/12/introducing-waterfall-tools/) - by Patrick Meenan
 - [How to use standard HTML video and audio lazy loading on the web today](https://engineering.squarespace.com/blog/2026/how-to-use-standard-html-video-and-audio-lazy-loading-on-the-web-today) - by Squarespace Engineering
