@@ -156,6 +156,7 @@ Welcome to the curated list of Web Performance Optimization resources. This repo
 
 ## Analyzers API
 
+- [Bulk Lighthouse & PageSpeed Audit](https://apify.com/ausbizstack/lighthouse-pagespeed-audit) - Run Lighthouse on hundreds of URLs through an API and get Core Web Vitals, scores and ranked fixes per page.
 - [PSI](https://github.com/GoogleChromeLabs/psi) - PageSpeed Insights for Node.js - with reporting.
 
 ## Application Performance Monitoring
