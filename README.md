@@ -148,6 +148,7 @@ Welcome to the curated list of Web Performance Optimization resources. This repo
 - [Pagelocity](https://pagelocity.com/) - A web performance optimization and analysis tool.
 - [Speed Racer](https://github.com/speedracer/speedracer) - Collect performance metrics for your library/application using Chrome headless.
 - [Lightest App](https://lightest.app/) - Webpage load time is extremely important for conversion and revenue. Visualize web performance against competitors.
+- [QuickSummit Redirect Map Checker](https://quicksummit.net/redirect-map-checker/) - Checks proposed CSV maps of up to 500 redirects for chains, loops, and conflicting targets in the browser before launch.
 - [Redirect Checker](https://github.com/brancogao/redirect-checker) - Analyze HTTP redirect chains, detect loops, and measure performance impact on page load times.
 - [Third Party Analysis Tool](https://tools.paulcalvano.com/wpt-third-party-analysis/) - Analyze third-party request risk, render-blocking impact, and potential single points of failure from WebPageTest runs.
 - [Web Font Analyzer](https://tools.paulcalvano.com/wpt-font-analysis/) - Inspect font loading timing, payload, and glyph usage using WebPageTest data.
