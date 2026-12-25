@@ -282,6 +282,7 @@ Welcome to the curated list of Web Performance Optimization resources. This repo
 - [ImageOptim-CLI](https://github.com/JamieMason/ImageOptim-CLI) - Automates ImageOptim, ImageAlpha, and JPEGmini for Mac to make batch optimization of images part of your automated build process.
 - [Tapnesh-CLI](https://github.com/JafarAkhondali/Tapnesh) - Tapnesh is a CLI tool that will optimize all your images in parallel easily and efficiently!
 - [Tinypng](https://tinypng.com/) - Advanced lossy compression for PNG images that preserves full alpha transparency.
+- [Image Format Converter](https://image-format-converter.com/png-to-webp/) - Convert a PNG or JPEG to WebP in the browser, with a quality slider and the file size before and after.
 - [Kraken Web-interface](https://kraken.io/web-interface) - Optimize your images and will be available for download for 12 hours.
 - [Compressor](https://compressor.io/) - Online image compressor for JPG, PNG, SVG and GIF.
 - [mozjpeg](https://github.com/mozilla/mozjpeg) - Improved JPEG encoder.
