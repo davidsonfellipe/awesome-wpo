@@ -333,6 +333,7 @@ Welcome to the curated list of Web Performance Optimization resources. This repo
 - [WebPageTest API Wrapper for Node.js](https://github.com/catchpoint/WebPageTest.api-nodejs) - WebPageTest API Wrapper is an npm package that wraps WebPageTest API for Node.js as a module and a command-line tool.
 - [WebPerformance Report](https://webperformancereport.com/) - Web performance report every week in your inbox. Get a Personalized Report on the Status of the E-commerce or Website that you want to monitor in terms of Web performance and Web optimization, Core Web Vitals are included.
 - [PageSpeed.ONE](https://pagespeed.one/) - Page speed monitoring with daily synthetic tests and current and historical CrUX field data for Core Web Vitals.
+- [Visual Sentinel](https://visualsentinel.com/) - Website monitoring with regional response timing and scheduled mobile Lighthouse runs (LCP, CLS, FCP, TTFB, TBT and Speed Index), plus uptime, SSL and pixel-level visual checks.
 
 ## Minifiers
 
