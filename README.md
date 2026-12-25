@@ -7,42 +7,35 @@ Welcome to the curated list of Web Performance Optimization resources. This repo
 
 > :globe_with_meridians: **Browse online:** This list is also available as a website at **[awesome-wpo.dev](https://awesome-wpo.dev/)**.
 
-## Categories
-
-:globe_with_meridians: [Awesome WPO / Website](https://awesome-wpo.dev/)
-
-:memo: [Awesome WPO / Articles](#articles)
-
-:books: [Awesome WPO / Books](#books)
-
-:book: [Awesome WPO / Docs](#documentation)
-
-:calendar: [Awesome WPO / Events](#events)
-
-:movie_camera: [Awesome WPO / Talks](#talks)
-
-## Table of Contents
-
-Here's a quick overview of the categories covered in this collection:
+## Contents
 
 - [Agent Skills](#agent-skills)
-- [Analyzers](README.md#analyzers)
-- [Analyzers API](README.md#analyzers---api)
+- [Articles](#articles)
+- [Books](#books)
+- [Case studies](#case-studies)
+- [Documentation](#documentation)
+- [Events](#events)
+  - [Conferences](#conferences)
+  - [Meetups](#meetups)
+- [Talks](#talks)
+- [Tools](#tools)
+- [Analyzers](#analyzers)
+- [Analyzers API](#analyzers-api)
 - [Application Performance Monitoring](#application-performance-monitoring)
+- [Real User Monitoring](#real-user-monitoring)
 - [Bundle Analyzer](#bundle-analyzer)
 - [Benchmarks](#benchmarks)
 - [Bookmarklets](#bookmarklets)
 - [CDN](#cdn)
 - [Core Web Vitals](#core-web-vitals)
 - [Extensions](#extensions)
-- [Image Optimizers](#image-optimizers)
 - [Generators](#generators)
+- [Image Optimizers](#image-optimizers)
 - [Lazyloaders](#lazyloaders)
 - [Loaders](#loaders)
 - [Metrics Monitor](#metrics-monitor)
 - [Minifiers](#minifiers)
 - [Miscellaneous](#miscellaneous)
-- [Real User Monitoring](#real-user-monitoring)
 - [SVG](#svg)
 - [Web Components](#web-components)
 - [Web server Benchmarks](#web-server-benchmarks)
@@ -50,7 +43,6 @@ Here's a quick overview of the categories covered in this collection:
 - [Specs](#specs)
 - [Stats](#stats)
 - [Other Awesome Lists](#other-awesome-lists)
-- [Contributing](#contributing)
 
 ## Agent Skills
 
@@ -64,7 +56,7 @@ Here's a quick overview of the categories covered in this collection:
 
 ## Articles
 
-> Browse on [awesome-wpo.dev](https://awesome-wpo.dev/) or see [ARTICLES.md](ARTICLES.md).
+> Browse on [awesome-wpo.dev](https://awesome-wpo.dev/articles) or see [ARTICLES.md](ARTICLES.md).
 
 ## Books
 
@@ -88,7 +80,7 @@ Here's a quick overview of the categories covered in this collection:
 - [Linux, Apache, MySQL, PHP Performance end-to-end](https://play.google.com/store/books/details/Colin_McKinnon_Linux_Apache_MySQL_PHP_Performance?id=Z3ciBgAAQBAJ) - Colin McKinnon.
 - [Web Components in Action](https://www.manning.com/books/web-components-in-action) - Ben Farrell.
 - [Image Optimization](https://www.smashingmagazine.com/printed-books/image-optimization/) - Addy Osmani.
-- [Performance Engineering in Practice](https://www.manning.com/books/performance-engineering-in-practice) - Den Odell.
+- [Fast by Default](https://www.manning.com/books/fast-by-default) - Den Odell.
 - [Web Performance Engineering in the Age of AI](https://www.oreilly.com/library/view/web-performance-engineering/9798341660182/) - Addy Osmani.
 
 ## Case studies
@@ -125,11 +117,11 @@ Here's a quick overview of the categories covered in this collection:
 
 ### Meetups
 
-> Browse on [awesome-wpo.dev](https://awesome-wpo.dev/) or see [MEETUPS.md](MEETUPS.md).
+> Browse on [awesome-wpo.dev](https://awesome-wpo.dev/meetups) or see [MEETUPS.md](MEETUPS.md).
 
 ## Talks
 
-> Browse on [awesome-wpo.dev](https://awesome-wpo.dev/) or see [TALKS.md](TALKS.md).
+> Browse on [awesome-wpo.dev](https://awesome-wpo.dev/talks) or see [TALKS.md](TALKS.md).
 
 ## Tools
 
@@ -145,8 +137,8 @@ Here's a quick overview of the categories covered in this collection:
 - [PageGym](https://pagegym.com) - Advanced page speed analysis and optimization tool for experienced users and technical SEO professionals.
 - [DebugBear](https://www.debugbear.com/) - Site monitoring based on Lighthouse. See how your scores and metrics changed over time, with a focus on understanding what caused each change. Paid product with a free 30-day trial.
 - [Page Speed](https://developers.google.com/speed) - The PageSpeed family of tools is designed to help you optimize the performance of your site. PageSpeed Insights products will help you identify performance best practices that can be applied to your site, and PageSpeed optimization tools can help you automate the process.
-- [Dareboost](https://www.dareboost.com/) - [Multi-audit] Website quality testing across performance, accessibility, SEO, and security best practices.
-- [Screpy](https://screpy.com) - [Multi-audit] AI-based performance, SEO, uptime, and quality monitoring.
+- [Dareboost](https://www.dareboost.com/) - \[Multi-audit] Website quality testing across performance, accessibility, SEO, and security best practices.
+- [Screpy](https://screpy.com) - \[Multi-audit] AI-based performance, SEO, uptime, and quality monitoring.
 - [YSlow](https://github.com/marcelduran/yslow) - Analyzes web pages and suggests ways to improve their performance based on a set of rules for high-performance web pages.
 - [Grunt-WebPageTest](https://github.com/sideroad/grunt-wpt) - Grunt plugin for continuous measurement of WebPageTest. ([Demo](http://sideroad.github.io/sample-wpt-page/))
 - [Grunt-perfbudget](https://github.com/tkadlec/grunt-perfbudget) - A Grunt.js task for enforcing a performance budget ([more on performance budgets](https://timkadlec.com/2013/01/setting-a-performance-budget/)).
@@ -162,7 +154,7 @@ Here's a quick overview of the categories covered in this collection:
 - [Webfont Usage Analyzer](https://github.com/paulcalvano/webfont-usage-analyzer) - Bookmarklet script to map loaded web fonts to visible DOM usage and help spot font optimization opportunities.
 - [Waterfall Tools](https://waterfall-tools.com/) - Advanced client-side network request waterfall viewer for HAR, WPT JSON, Chrome traces/netlogs, and tcpdump captures.
 
-## Analyzers - API
+## Analyzers API
 
 - [PSI](https://github.com/GoogleChromeLabs/psi) - PageSpeed Insights for Node.js - with reporting.
 
@@ -340,6 +332,7 @@ Here's a quick overview of the categories covered in this collection:
 - [Telescope](https://github.com/cloudflare/telescope) - Cross-browser web performance testing CLI and library built on Playwright; collects HAR, Web Vitals, resource timing, console logs, screenshots, and filmstrip across Chrome, Firefox, Safari, and Edge.
 - [WebPageTest API Wrapper for Node.js](https://github.com/catchpoint/WebPageTest.api-nodejs) - WebPageTest API Wrapper is an npm package that wraps WebPageTest API for Node.js as a module and a command-line tool.
 - [WebPerformance Report](https://webperformancereport.com/) - Web performance report every week in your inbox. Get a Personalized Report on the Status of the E-commerce or Website that you want to monitor in terms of Web performance and Web optimization, Core Web Vitals are included.
+- [PageSpeed.ONE](https://pagespeed.one/) - Page speed monitoring with daily synthetic tests and current and historical CrUX field data for Core Web Vitals.
 - [Visual Sentinel](https://visualsentinel.com/) - Website monitoring with regional response timing and scheduled mobile Lighthouse runs (LCP, CLS, FCP, TTFB, TBT and Speed Index), plus uptime, SSL and pixel-level visual checks.
 
 ## Minifiers
@@ -420,6 +413,7 @@ Here's a quick overview of the categories covered in this collection:
 
 - [PageSpeed Module](https://modpagespeed.com/docs/getting-started/) - PageSpeed speeds up your site and reduces page load time. This open-source web server module automatically applies web performance best practices to pages and associated assets (CSS, JavaScript, images) without requiring that you modify your existing content or workflow. PageSpeed is available as a module for Apache 2.x and Nginx 1.x.
 - [WebP-detect](https://github.com/igrigorik/webp-detect) - WebP with Accept negotiation.
+- [Owin.Compression](https://github.com/Thorium/Owin.Compression) - Deflate, GZip and Brotli response compression middleware with ETag caching for OWIN self-host and ASP.NET Core.
 
 ## Specs
 
