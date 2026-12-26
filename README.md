@@ -204,6 +204,7 @@ Welcome to the curated list of Web Performance Optimization resources. This repo
 - [JSPerf](https://github.com/jsperf/jsperf.com) - Create and share test cases comparing JavaScript snippet performance via benchmarks. `Follow this issue for updates: https://github.com/jsperf/jsperf.com/issues/537`.
 - [PHPench](https://github.com/mre/PHPench) - Graphical output for PHP benchmarks: plot any function's runtime in real time with GnuPlot and export an image of the result.
 - [php-bench](https://github.com/jacobbednarz/php-bench) - Benchmark and profile PHP code blocks whilst measuring the performance footprint.
+- [meeting-speed-benchmark](https://github.com/FlicLabs/meeting-speed-benchmark) - Open-source Playwright and Chromium CDP benchmark for measuring browser video meeting join speed, latency, and low-bandwidth stability (150-350 kbps).
 
 ## Bookmarklets
 
