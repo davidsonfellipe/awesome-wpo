@@ -175,6 +175,7 @@ Welcome to the curated list of Web Performance Optimization resources. This repo
 - [SpeedCurve](https://www.speedcurve.com/features/performance-monitoring/) - Web performance monitoring combining synthetic testing, RUM, Lighthouse, Core Web Vitals, performance budgets, and competitive benchmarking.
 - [Boomerang (Open Source)](https://akamai.github.io/boomerang/oss/) - Documentation for the Open Source version of Boomerang, which is maintained by Akamai employees with contributions from the OSS community.
 - [Akamai mPulse Boomerang](https://techdocs.akamai.com/mpulse-boomerang/docs/welcome-to-mpulse-boomerang) - Documentation for the Akamai mPulse version of Boomerang, which includes additions specific to interacting with mPulse.
+- [fastmon](https://fastmon.eu/) - Real user monitoring and web analytics (for online shops) that shows Core Web Vitals, JavaScript errors, and Server-Timing next to traffic sources, orders, and revenue, with scheduled Lighthouse checks and hosting in Germany.
 
 ## Bundle Analyzer
 
